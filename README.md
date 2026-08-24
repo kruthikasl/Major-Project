@@ -55,3 +55,27 @@ qr_inventory/
 ├── generate_qr.py
 ├── scan_qr.py
 └── test_mongodb.py
+
+Then add these sections **after your Project Structure**:
+
+```markdown
+## Current Prototype
+
+The current prototype uses sample products such as Mango, Apple, and Banana. Each product is associated with a QR ID stored in MongoDB.
+
+When a QR code is scanned using the laptop camera, OpenCV detects and decodes the QR code. The QR ID is then searched in MongoDB to identify the product.
+
+If the product is found, one quantity is deducted from the available stock and the transaction is stored in the MongoDB `transactions` collection.
+
+## Example Output
+
+```text
+QR Code Detected: MANGO001
+
+Product Name: Mango
+Stock Before: 50
+
+PRODUCT DEDUCTED
+Mango → -1
+
+Stock Remaining: 49
