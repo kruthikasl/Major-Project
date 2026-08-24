@@ -1,0 +1,48 @@
+[{
+  "_id": {
+    "$oid": "6a8ab98663481e67f4469c66"
+  },
+  "qr_id": "MANGO001",
+  "name": "Mango",
+  "quantity": 47
+},
+{
+  "_id": {
+    "$oid": "6a8ab98663481e67f4469c67"
+  },
+  "qr_id": "APPLE001",
+  "name": "Apple",
+  "quantity": 27
+},
+{
+  "_id": {
+    "$oid": "6a8ab98663481e67f4469c68"
+  },
+  "qr_id": "BANANA001",
+  "name": "Banana",
+  "quantity": 38
+},
+{
+  "_id": {
+    "$oid": "6a8ab9bfcdf93e616006e8e1"
+  },
+  "qr_id": "MANGO001",
+  "name": "Mango",
+  "quantity": 50
+},
+{
+  "_id": {
+    "$oid": "6a8ab9bfcdf93e616006e8e2"
+  },
+  "qr_id": "APPLE001",
+  "name": "Apple",
+  "quantity": 30
+},
+{
+  "_id": {
+    "$oid": "6a8ab9bfcdf93e616006e8e3"
+  },
+  "qr_id": "BANANA001",
+  "name": "Banana",
+  "quantity": 40
+}]

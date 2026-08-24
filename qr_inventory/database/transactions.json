@@ -1,0 +1,112 @@
+[{
+  "_id": {
+    "$oid": "6a8acc8f446e4bf5d0d4add5"
+  },
+  "qr_id": "MANGO001",
+  "product": "Mango",
+  "action": "DEDUCT",
+  "change": -1,
+  "previus_quantity": 50,
+  "current_quantity": 49,
+  "time": {
+    "$date": "2026-08-23T16:03:51.167Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a8ace00e5cc15f8b3c1d717"
+  },
+  "qr_id": "MANGO001",
+  "product": "Mango",
+  "action": "DEDUCT",
+  "change": -1,
+  "previus_quantity": 49,
+  "current_quantity": 48,
+  "time": {
+    "$date": "2026-08-23T16:10:00.387Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a8ace05e5cc15f8b3c1d718"
+  },
+  "qr_id": "APPLE001",
+  "product": "Apple",
+  "action": "DEDUCT",
+  "change": -1,
+  "previus_quantity": 30,
+  "current_quantity": 29,
+  "time": {
+    "$date": "2026-08-23T16:10:05.865Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a8acecb27623fbf10ba0a4a"
+  },
+  "qr_id": "BANANA001",
+  "product": "Banana",
+  "action": "DEDUCT",
+  "change": -1,
+  "previus_quantity": 40,
+  "current_quantity": 39,
+  "time": {
+    "$date": "2026-08-23T16:13:23.121Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a8aced227623fbf10ba0a4b"
+  },
+  "qr_id": "APPLE001",
+  "product": "Apple",
+  "action": "DEDUCT",
+  "change": -1,
+  "previus_quantity": 29,
+  "current_quantity": 28,
+  "time": {
+    "$date": "2026-08-23T16:13:30.728Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a8acf6327623fbf10ba0a4c"
+  },
+  "qr_id": "BANANA001",
+  "product": "Banana",
+  "action": "DEDUCT",
+  "change": -1,
+  "previus_quantity": 39,
+  "current_quantity": 38,
+  "time": {
+    "$date": "2026-08-23T16:15:55.511Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a8acf7b27623fbf10ba0a4d"
+  },
+  "qr_id": "MANGO001",
+  "product": "Mango",
+  "action": "DEDUCT",
+  "change": -1,
+  "previus_quantity": 48,
+  "current_quantity": 47,
+  "time": {
+    "$date": "2026-08-23T16:16:19.245Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a8acf8127623fbf10ba0a4e"
+  },
+  "qr_id": "APPLE001",
+  "product": "Apple",
+  "action": "DEDUCT",
+  "change": -1,
+  "previus_quantity": 28,
+  "current_quantity": 27,
+  "time": {
+    "$date": "2026-08-23T16:16:25.190Z"
+  }
+}]
