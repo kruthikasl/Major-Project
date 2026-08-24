@@ -56,7 +56,6 @@ qr_inventory/
 ├── scan_qr.py
 └── test_mongodb.py
 
-```markdown
 ## Current Prototype
 
 The current prototype uses sample products such as Mango, Apple, and Banana. Each product is associated with a QR ID stored in MongoDB.
