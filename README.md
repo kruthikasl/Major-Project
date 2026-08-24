@@ -56,8 +56,6 @@ qr_inventory/
 ├── scan_qr.py
 └── test_mongodb.py
 
-Then add these sections **after your Project Structure**:
-
 ```markdown
 ## Current Prototype
 
