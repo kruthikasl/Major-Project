@@ -76,3 +76,15 @@ PRODUCT DEDUCTED
 Mango → -1
 
 Stock Remaining: 49
+
+## Web-Based Shopping Cart
+
+A simple fruit shopping cart prototype developed using HTML, CSS, and JavaScript.
+
+### Features
+
+- Fruit product display
+- Add to cart
+- Quantity tracking
+- Total item calculation
+- Total price calculation
